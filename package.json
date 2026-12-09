@@ -1,0 +1,18 @@
+{
+  "name": "tubecontext",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Chrome extension that turns a YouTube video into a transcript with slide screenshots",
+  "scripts": {
+    "test": "node --test tests/unit",
+    "check": "tsc --noEmit -p jsconfig.json",
+    "e2e": "node tests/e2e/run.mjs",
+    "icons": "mkdir -p extension/icons && for s in 16 32 48 128; do magick -background none -density 1152 assets/icon.svg -resize ${s}x${s} extension/icons/icon-$s.png; done"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "playwright-core": "^1.65.2",
+    "typescript": "^7.0.2"
+  }
+}

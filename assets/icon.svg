@@ -1,4 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#7c3aed"/>
-  <text x="32" y="32" dy="0.35em" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="32" font-weight="600" fill="#ffffff">T</text>
+  <rect x="5" y="4" width="54" height="56" rx="10" fill="#18181b" stroke="#3f3f46" stroke-width="2.5"/>
+  <rect x="12" y="10.5" width="40" height="26" rx="5" fill="#dc2626"/>
+  <g fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16.5 20V15.5a1 1 0 0 1 1-1H22"/>
+    <path d="M42 14.5h4.5a1 1 0 0 1 1 1V20"/>
+    <path d="M47.5 27v4.5a1 1 0 0 1-1 1H42"/>
+    <path d="M22 32.5h-4.5a1 1 0 0 1-1-1V27"/>
+  </g>
+  <path d="M29 18.5 L37.5 23.5 L29 28.5 Z" fill="#ffffff" stroke="#ffffff" stroke-width="1.4" stroke-linejoin="round"/>
+  <rect x="12" y="42.5" width="40" height="4.8" rx="2.4" fill="#ffffff"/>
+  <rect x="12" y="50.5" width="27" height="4.8" rx="2.4" fill="#a1a1aa"/>
 </svg>

@@ -2,8 +2,6 @@
 
 # TubeContext
 
-Created in [T3 Code](https://t3.codes).
-
 Chrome extension that turns a YouTube video into a zip: the full transcript as Markdown, with screenshots of the slides and diagrams placed where they appear.
 
 ## Load it
